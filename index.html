@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science & Product Analytics Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-color: #38bdf8;
+            --accent-hover: #0284c7;
+            --border-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-color);
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            list-style: none;
+        }
+
+        .contact-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .contact-links a:hover {
+            color: var(--accent-color);
+        }
+
+        section {
+            margin: 3rem 0;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 0.75rem;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-card {
+            background-color: var(--card-bg);
+            padding: 1.25rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .skill-card h3 {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background-color: #0369a1;
+            color: #e0f2fe;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header / Hero Section -->
+        <header>
+            <h1>Data Science & Product Analytics</h1>
+            <p class="subtitle">Turning Complex Data into Actionable Product Strategy</p>
+            <ul class="contact-links">
+                <li><a href="mailto:your.email@example.com">Email</a></li>
+                <li><a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></li>
+                <li><a href="https://github.com/yourusername" target="_blank">GitHub</a></li>
+            </ul>
+        </header>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Data Science and Product Analytics professional specializing in translating raw data into impactful user experiences and measurable business outcomes. My work focuses on designing rigorous experimentation frameworks, building data-driven customer segmentation models, and deriving strategic insights to optimize product growth and retention.
+            </p>
+        </section>
+
+        <!-- Core Competencies / Skills Section -->
+        <section id="skills">
+            <h2>Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>A/B Testing & Experimentation</h3>
+                    <p>Hypothesis generation, sample size calculation, variance reduction, and statistical analysis.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Customer Segmentation</h3>
+                    <p>Behavioral clustering, user persona modeling, and targeted engagement analytics.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Predictive Modeling</h3>
+                    <p>Machine learning classification, regression analysis, and churn risk detection.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Product & Funnel Analytics</h3>
+                    <p>Conversion funnel optimization, retention analysis, and user path analysis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Selected Projects Section -->
+        <section id="projects">
+            <h2>Featured Experience & Impact</h2>
+
+            <div class="project-card">
+                <h3>Experimentation Framework & Feature Testing</h3>
+                <p>Designed and analyzed end-to-end A/B tests for product features, optimizing rollout strategies and ensuring statistical validity across high-volume user traffic.</p>
+                <div class="tags">
+                    <span class="tag">A/B Testing</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Product Metrics</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>User Segmentation & Behavioral Profiling</h3>
+                <p>Developed behavioral segmentation models to categorize distinct user cohorts, powering personalized content delivery and improving user retention strategies.</p>
+                <div class="tags">
+                    <span class="tag">Machine Learning</span>
+                    <span class="tag">Clustering</span>
+                    <span class="tag">Customer Analytics</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer>
+            <p>&copy; 2026 Data Science & Analytics Portfolio. Built with clean HTML/CSS.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
